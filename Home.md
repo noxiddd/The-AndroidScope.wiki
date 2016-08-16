@@ -1,5 +1,7 @@
 ##Welcome to the The-AndroidScope wiki!
 
+This app essentially is a cheap oscilloscope alternative allowing the user to view and even save as a photo signal their chart.This page summarises how it works
+
 The [FelHr85](https://github.com/felHR85/UsbSerial) UsbSerial library is used to communicate with the UsbSerial device, which in this case is the arduino.
 
 The port is handled in the [ConnectSerive](https://github.com/noxiddd/The-AndroidScope/blob/master/main/java/com/example/noxid/androidgraphingui/ConnectService.java) class which sends the data to [Splash](https://github.com/noxiddd/The-AndroidScope/blob/master/main/java/com/example/noxid/androidgraphingui/Splash.java) via a handler.
