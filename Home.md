@@ -1,3 +1,9 @@
 ##Welcome to the The-AndroidScope wiki!
 
-The [FelHr85](https://github.com/felHR85/UsbSerial) UsbSerial library 
+The [FelHr85](https://github.com/felHR85/UsbSerial) UsbSerial library is used to communicate with the UsbSerial device, which in this case is the arduino.
+
+The port is handled in the [ConnectSerive](https://github.com/noxiddd/The-AndroidScope/blob/master/main/java/com/example/noxid/androidgraphingui/ConnectService.java) class which sends the data to [Splash](https://github.com/noxiddd/The-AndroidScope/blob/master/main/java/com/example/noxid/androidgraphingui/Splash.java) via a handler.
+
+In Splash the data is concatenated in a string after 3 inputs of data and this is split by the space regex and the middle string derived is parsed as a float. The concatenation ensures accuracy of data sent however it reduces the speed to probably a third of what is would normally be.
+
+
