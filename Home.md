@@ -1,6 +1,6 @@
 ##Welcome to the The-AndroidScope wiki!
 
-This app essentially is a cheap oscilloscope alternative allowing the user to view and even save as a photo signal their chart.This page summarises how it works
+This app essentially is a cheap oscilloscope alternative allowing the user to view and even save as a photo signal their chart.This page summarises how it works.
 
 The [FelHr85](https://github.com/felHR85/UsbSerial) UsbSerial library is used to communicate with the UsbSerial device, which in this case is the arduino.
 
