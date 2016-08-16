@@ -6,4 +6,12 @@ The port is handled in the [ConnectSerive](https://github.com/noxiddd/The-Androi
 
 In Splash the data is concatenated in a string after 3 inputs of data and this is split by the space regex and the middle string derived is parsed as a float. The concatenation ensures accuracy of data sent however it reduces the speed to probably a third of what is would normally be.
 
+To send data to both [MainActivity](https://github.com/noxiddd/The-AndroidScope/blob/master/main/java/com/example/noxid/androidgraphingui/MainActivity.java) and [TwoChannels](https://github.com/noxiddd/The-AndroidScope/blob/master/main/java/com/example/noxid/androidgraphingui/TwoChannels.java) the [EventBus](https://github.com/greenrobot/EventBus) library is used, it easily allows sending data between activities, fragments, services e.t.c.
+
+Finally the data is recieved and plotted by the charts in both MainActivity and TwoChannels. 
+
+
+#<em>Important note</em>, Splash is really the 'Main' Activity of the APP
+
+The chart used is [MpAndroidChart](https://github.com/PhilJay/MPAndroidChart), which comes with the ability to save the chart as a picture file in the gallery
 
