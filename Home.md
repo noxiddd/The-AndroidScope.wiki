@@ -14,6 +14,10 @@ To send data to both [MainActivity](https://github.com/noxiddd/The-AndroidScope/
 
 Finally the data is recieved and plotted by the charts in both MainActivity and TwoChannels. 
 
+![MainActiviy](https://github.com/noxiddd/The-AndroidScope/blob/master/main/device-2016-08-16-014458.png)
+
+
+
 
 ![TwoChannels](https://github.com/noxiddd/The-AndroidScope/blob/master/main/TwoChannels.png)
 
