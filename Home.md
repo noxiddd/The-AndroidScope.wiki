@@ -15,6 +15,7 @@ To send data to both [MainActivity](https://github.com/noxiddd/The-AndroidScope/
 Finally the data is recieved and plotted by the charts in both MainActivity and TwoChannels. 
 
 
+![TwoChannels](https://github.com/noxiddd/The-AndroidScope/blob/master/main/TwoChannels.png)
 
 
 #<em>Important note</em>, Splash is really the 'Main' Activity of the APP
