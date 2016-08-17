@@ -1,5 +1,7 @@
 ##Welcome to the The-AndroidScope wiki!
 
+![Splash Screen](https://github.com/noxiddd/The-AndroidScope/blob/master/main/splash.png)
+
 This app essentially is a cheap oscilloscope alternative allowing the user to view and even save as a photo signal their chart.This page summarises how it works.
 
 The [FelHr85](https://github.com/felHR85/UsbSerial) UsbSerial library is used to communicate with the UsbSerial device, which in this case is the arduino.
@@ -13,7 +15,11 @@ To send data to both [MainActivity](https://github.com/noxiddd/The-AndroidScope/
 Finally the data is recieved and plotted by the charts in both MainActivity and TwoChannels. 
 
 
+
+
 #<em>Important note</em>, Splash is really the 'Main' Activity of the APP
 
-The chart used is [MpAndroidChart](https://github.com/PhilJay/MPAndroidChart), which comes with the ability to save the chart as a picture file in the gallery
+The chart used is [MpAndroidChart](https://github.com/PhilJay/MPAndroidChart), which comes with the ability to save the chart as a picture file in the gallery.
+
+
 
