@@ -24,7 +24,11 @@ Finally the data is recieved and plotted by the charts in both MainActivity and 
 
 #<em>Important note</em>, Splash is really the 'Main' Activity of the APP
 
-The chart used is [MpAndroidChart](https://github.com/PhilJay/MPAndroidChart), which comes with the ability to save the chart as a picture file in the gallery.
+The charting Library used is [MpAndroidChart](https://github.com/PhilJay/MPAndroidChart), which comes with the ability to save the chart as a picture file in the gallery. This is exploited by added a timestamp on each picture, allowing multiple pictures without overwriting.
+
+
+Author/s
+-Jevaughn Dixon 
 
 
 
