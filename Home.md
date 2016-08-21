@@ -27,8 +27,6 @@ Finally the data is recieved and plotted by the charts in both MainActivity and 
 The charting Library used is [MpAndroidChart](https://github.com/PhilJay/MPAndroidChart), which comes with the ability to save the chart as a picture file in the gallery. This is exploited by added a timestamp on each picture, allowing multiple pictures without overwriting.
 
 
-Author/s
--Jevaughn Dixon 
 
 
 
