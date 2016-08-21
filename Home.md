@@ -1,6 +1,6 @@
 ##Welcome to the The-AndroidScope wiki!
 
-![Splash Screen](https://github.com/noxiddd/The-AndroidScope/blob/master/main/splash.png)
+![Splash Screen](https://github.com/noxiddd/The-AndroidScope/blob/UI-update/new-look-2016-08-21-133544.png)
 
 This app essentially is a cheap oscilloscope alternative allowing the user to view and even save as a photo signal their chart.This page summarises how it works.
 
